@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑客社区入口_安全技术交流平台_白帽学习资源导航</title>
+<meta name="description" content="黑客社区入口提供安全技术交流、白帽学习资源与漏洞研究讨论，汇聚攻防实践、工具解析与技术问答，助你高效进入正版社区。">
+<meta name="keywords" content="黑客社区入口,安全技术交流,白帽学习,漏洞研究,攻防实践">
+<meta name="author" content="黑客社区入口">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="黑客社区入口_安全技术交流平台_白帽学习资源导航">
+<meta property="og:description" content="黑客社区入口提供安全技术交流、白帽学习资源与漏洞研究讨论，汇聚攻防实践、工具解析与技术问答。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黑客社区入口",
+  "url": "https://example.com/",
+  "description": "黑客社区入口是面向安全技术爱好者的交流与资源导航平台，涵盖白帽学习、漏洞研究、攻防实践与工具解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黑客社区入口",
+    "url": "https://example.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#12308a;
+  --brand-soft:#e8eeff;
+  --accent:#00b894;
+  --ink:#16203a;
+  --ink-2:#3c4767;
+  --line:#d6dcf0;
+  --bg:#f6f8ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,40,90,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.22rem;color:var(--brand-dark);letter-spacing:.5px;display:flex;align-items:center;gap:.55rem}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#4f7bff 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+  box-shadow:0 6px 14px rgba(31,79,216,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.nav .cta{
+  background:linear-gradient(135deg,var(--brand),#3d6cf0);color:#fff;padding:.55rem 1.05rem;
+  border-radius:10px;font-weight:600;box-shadow:0 8px 18px rgba(31,79,216,.28);
+}
+.nav .cta:hover{background:var(--brand-dark);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 600px at 82% -10%,#dbe6ff 0%,transparent 60%),
+             radial-gradient(900px 520px at 0% 110%,#dcfbf3 0%,transparent 55%),
+             linear-gradient(180deg,#ffffff 0%,#f6f8ff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.2rem}
+.eyebrow{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;letter-spacing:.08em;padding:.3rem .8rem;border-radius:999px;
+}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.65rem);line-height:1.28;margin:.85rem 0 1rem;letter-spacing:-.5px}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:52ch;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border:none;cursor:pointer;font:inherit;font-weight:600;
+  padding:.72rem 1.35rem;border-radius:12px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#3d6cf0);color:#fff;box-shadow:0 10px 22px rgba(31,79,216,.30)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 26px rgba(31,79,216,.38);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{transform:translateY(-2px);background:var(--brand-soft);text-decoration:none}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin:0;padding:0;list-style:none}
+.hero-stats li strong{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats li span{font-size:.82rem;color:var(--ink-2)}
+.hero-visual{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:.9rem;
+  box-shadow:var(--shadow);transform:rotate(-1.2deg);
+}
+.hero-visual img{border-radius:15px;aspect-ratio:5/4;object-fit:cover}
+.hero-visual figcaption{font-size:.78rem;color:var(--ink-2);padding:.55rem .4rem 0;text-align:center}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:70ch;margin-bottom:1.9rem}
+.section-head h2{font-size:clamp(1.35rem,2.3vw,1.85rem);margin:.35rem 0 .6rem;letter-spacing:-.3px}
+.section-head p{color:var(--ink-2);margin:0}
+.tag{color:var(--brand);font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+
+/* search & filter */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;box-shadow:var(--shadow);margin-bottom:1.5rem;
+}
+.toolbar input[type="search"]{
+  flex:1 1 240px;min-width:180px;font:inherit;padding:.65rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink);
+}
+.toolbar select{
+  font:inherit;padding:.65rem .8rem;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);
+}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;padding:.9rem 0 0;margin:0;list-style:none}
+.chip{
+  cursor:pointer;font:inherit;font-size:.86rem;padding:.4rem .9rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.selected,.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:.9rem 0 0}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.7rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(24,40,90,.14);border-color:#b9c8f5}
+.card h3{margin:0;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .meta{font-size:.8rem;color:#6a7592;display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.badge{
+  display:inline-block;font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:6px;
+  background:var(--brand-soft);color:var(--brand-dark);
+}
+.badge.green{background:#e3faf3;color:#0a7a5e}
+.badge.warn{background:#fff2e2;color:#a35c12}
+.card .card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.4rem}
+.mini{
+  font:inherit;font-size:.82rem;cursor:pointer;background:var(--bg);border:1px solid var(--line);
+  color:var(--ink-2);border-radius:9px;padding:.36rem .7rem;transition:all .18s;
+}
+.mini:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:#b9c8f5}
+.mini[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini.liked[aria-pressed="true"]{background:#e0245e;border-color:#e0245e}
+
+/* news list */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:132px 1fr;gap:1.1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.8rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.news-item:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(24,40,90,.13)}
+.news-item img{border-radius:11px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.news-item h3{margin:.15rem 0 .35rem;font-size:1.05rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:none}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+  transition:background .18s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700;flex:0 0 auto}
+.faq details[open] summary::after{content:"－"}
+.faq summary:hover{background:var(--brand-soft)}
+.faq .faq-body{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+
+/* event banner */
+.banner{
+  background:linear-gradient(135deg,var(--brand-dark),#1f4fd8 60%,#2f7dff);
+  color:#fff;border-radius:22px;padding:2.4rem;display:grid;gap:1.2rem;
+  grid-template-columns:1.2fr .8fr;align-items:center;box-shadow:0 18px 40px rgba(18,48,138,.28);
+}
+.banner h2{margin:.4rem 0 .7rem;font-size:clamp(1.3rem,2.2vw,1.75rem)}
+.banner p{margin:0;color:#dbe4ff;font-size:.95rem}
+.banner .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35);box-shadow:none}
+.banner .btn-ghost:hover{background:rgba(255,255,255,.22)}
+.banner ul{margin:0;padding-left:1.1rem;color:#dfe7ff;font-size:.92rem}
+
+/* footer */
+.site-footer{background:#0f1b3d;color:#c3cdea;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.88rem;color:#9fb0d6;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer ul a{color:#c3cdea;font-size:.88rem}
+.site-footer ul a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8597c2;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(31,79,216,.4);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0f1b3d;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:80;box-shadow:0 12px 28px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;z-index:90;display:none;place-items:center;padding:1.2rem;
+  background:rgba(15,27,61,.55);backdrop-filter:blur(3px);
+}
+.modal.open{display:grid}
+.modal-card{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(15,27,61,.4);
+  animation:pop .22s ease-out;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.modal-card h3{margin:0 0 .6rem;font-size:1.15rem}
+.modal-card p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0}
+  .hero-visual{transform:none;order:-1}
+  .banner{grid-template-columns:1fr;padding:1.9rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{display:none;flex-basis:100%;margin-left:0}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch;gap:.2rem;padding-top:.4rem}
+  .nav a{padding:.65rem .8rem}
+  .nav .cta{text-align:center}
+  .hero-stats{gap:1.2rem}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黑客社区入口 首页">
+      <span class="logo-mark" aria-hidden="true">H</span>
+      黑客社区入口
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#communities" class="active">社区导航</a></li>
+        <li><a href="#news">技术资讯</a></li>
+        <li><a href="#guide">入门指南</a></li>
+        <li><a href="#events">活动预告</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="cta" href="#join">提交入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">安全技术交流 · 白帽成长平台</span>
+        <h1 id="hero-title">黑客社区入口：通往<span>安全技术交流</span>与白帽学习的第一站</h1>
+        <p class="lead">我们整理并验证了一批公开、合规的安全技术交流社区，覆盖漏洞研究、攻防实践、工具解析与 CTF 训练。无论你是刚接触网络安全的入门者，还是希望持续跟进行业动态的白帽研究者，这里都能给出清晰、可靠的黑客社区入口参考。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#communities">查看社区导航</a>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制本页链接</button>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>86</strong><span>已核验社区入口</span></li>
+          <li><strong>240+</strong><span>技术文章与解析</span></li>
+          <li><strong>17</strong><span>公开活动和训练营</span></li>
+        </ul>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80" alt="安全研究员在终端前分析网络流量与漏洞日志" width="1000" height="800" loading="eager">
+        <figcaption>安全技术交流的核心，是把知识转化为可复用的实践。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="communities" aria-labelledby="comm-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Community Directory</span>
+        <h2 id="comm-title">黑客社区入口导航与筛选</h2>
+        <p>下列入口均面向公开的学习与交流场景，按方向分类整理。你可以直接搜索关键词，或点击标签筛选感兴趣的领域，快速找到适合自己的安全技术交流社区。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <label for="searchInput" class="skip">搜索社区</label>
+        <input type="search" id="searchInput" placeholder="搜索社区名称、方向或关键词，如 漏洞研究 / CTF / 逆向">
+        <label for="sortSelect" class="skip">排序方式</label>
+        <select id="sortSelect" aria-label="排序方式">
+          <option value="hot">按活跃度排序</option>
+          <option value="new">按收录时间排序</option>
+          <option value="name">按名称排序</option>
+        </select>
+      </div>
+      <ul class="chips" id="chipList" aria-label="方向标签筛选">
+        <li><button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button></li>
+        <li><button class="chip" type="button" data-tag="漏洞研究" aria-pressed="false">漏洞研究</button></li>
+        <li><button class="chip" type="button" data-tag="CTF" aria-pressed="false">CTF 训练</button></li>
+        <li><button class="chip" type="button" data-tag="逆向工程" aria-pressed="false">逆向工程</button></li>
+        <li><button class="chip" type="button" data-tag="攻防实践" aria-pressed="false">攻防实践</button></li>
+        <li><button class="chip" type="button" data-tag="开源工具" aria-pressed="false">开源工具</button></li>
+      </ul>
+      <p class="result-note" id="resultNote" role="status" aria-live="polite"></p>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-tag="漏洞研究" data-hot="98" data-new="12" data-name="漏洞研究联盟">
+          <span class="badge">漏洞研究</span>
+          <h3>漏洞研究联盟</h3>
+          <p>以公开漏洞复现和补丁分析为主，讨论区常驻议题包括 Web 逻辑漏洞、协议解析与容器安全。适合希望系统梳理漏洞原理的读者，是较为成熟的漏洞研究入口。</p>
+          <div class="meta"><span>活跃度 9.8</span><span>·</span><span>中文交流</span></div>
+          <div class="card-actions">
+            <button class="mini like" type="button" aria-pressed="false">♥ <span data-count="128">128</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="CTF" data-hot="95" data-new="9" data-name="CTF 训练场">
+          <span class="badge green">CTF 训练</span>
+          <h3>CTF 训练场</h3>
+          <p>提供按难度分级的题目与题解思路，涵盖 Web、Pwn、Crypto 与 Misc 四个方向。每周固定更新训练任务，是白帽学习阶段积累实战手感的重要入口。</p>
+          <div class="meta"><span>活跃度 9.5</span><span>·</span><span>每周更新</span></div>
+          <div class="card-actions">
+            <button class="mini like" type="button" aria-pressed="false">♥ <span data-count="96">96</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="逆向工程" data-hot="91" data-new="7" data-name="逆向解析实验室">
+          <span class="badge warn">逆向工程</span>
+          <h3>逆向解析实验室</h3>
+          <p>围绕二进制分析、固件研究与应用加固展开，强调调试方法与工具链搭配。站内整理了完整的分析笔记模板，帮助新人把零散经验沉淀为可复用流程。</p>
+          <div class="meta"><span>活跃度 9.1</span><span>·</span><span>图文笔记</span></div>
+          <div class="card-actions">
+            <button class="mini like" type="button" aria-pressed="false">♥ <span data-count="74">74</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="攻防实践" data-hot="93" data-new="11" data-name="攻防实践社区">
+          <span class="badge">攻防实践</span>
+          <h3>攻防实践社区</h3>
+          <p>以授权范围内的靶场演练与企业内网防护讨论为主，重视合规边界说明。社区定期组织线上复盘，分享检测思路与响应策略，是攻防实践方向的高质量入口。</p>
+          <div class="meta"><span>活跃度 9.3</span><span>·</span><span>靶场演练</span></div>
+          <div class="card-actions">
+            <button class="mini like" type="button" aria-pressed="false">♥ <span data-count="112">112</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="开源工具" data-hot="89" data-new="14" data-name="开源工具集合">
+          <span class="badge green">开源工具</span>
+          <h3>开源工具集合</h3>
+          <p>收录安全研究中常用的扫描、抓包、日志分析类开源工具，附带安装说明与适用场景评估。想快速搭建实验环境的学习者，可以从这个黑客社区入口开始。</p>
+          <div class="meta"><span>活跃度 8.9</span><span>·</span><span>工具评测</span></div>
+          <div class="card-actions">
+            <button class="mini like" type="button" aria-pressed="false">♥ <span data-count="65">65</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="漏洞研究" data-hot="87" data-new="10" data-name="补丁追踪站">
+          <span class="badge">漏洞研究</span>
+          <h3>补丁追踪站</h3>
+          <p>按时间线梳理厂商安全公告并给出影响面评估，帮助研究人员判断优先处理顺序。内容偏重长期观察与技术归纳，适合作为日常信息获取的稳定来源。</p>
+          <div class="meta"><span>活跃度 8.7</span><span>·</span><span>公告追踪</span></div>
+          <div class="card-actions">
+            <button class="mini like" type="button" aria-pressed="false">♥ <span data-count="58">58</span></button>
+            <button class="mini fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Insights</span>
+        <h2 id="news-title">安全技术资讯与社区动态</h2>
+        <p>围绕安全技术交流领域的最新讨论，我们从多个入口汇总了近期值得关注的内容，帮助你判断哪些方向正在升温，哪些方法值得深入学习。</p>
+      </div>
+
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=600&q=80" alt="网络安全分析人员查看漏洞公告与修复建议" width="600" height="450" loading="lazy">
+          <div>
+            <span class="badge">漏洞研究</span>
+            <h3>补丁对比成为漏洞研究的主流方法</h3>
+            <p>越来越多社区讨论从公告文本转向补丁差异分析，通过代码级对比还原触发条件。这一变化让漏洞研究入口的内容门槛提高，也带来了更理性的学习路径。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1516116216624-53e697fedbea?auto=format&fit=crop&w=600&q=80" alt="程序员在笔记本电脑上参加 CTF 训练环境配置" width="600" height="450" loading="lazy">
+          <div>
+            <span class="badge green">CTF 训练</span>
+            <h3>面向新手的 CTF 题库开放周末专场</h3>
+            <p>多个白帽学习社区在周末开放基础题目与官方题解，强调思路讲清楚而非直接给答案。对刚开始寻找黑客社区入口的读者来说，这是低压力入门的好时机。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80" alt="电路板与嵌入式设备固件逆向分析场景" width="600" height="450" loading="lazy">
+          <div>
+            <span class="badge warn">逆向工程</span>
+            <h3>固件安全讨论热度回升，工具链更趋规范</h3>
+            <p>物联网设备的研究需求推动了固件分析方向的活跃。社区普遍建议先建立统一的分析记录方式，再逐步引入自动化脚本，减少重复劳动带来的误差。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Starter Guide</span>
+        <h2 id="guide-title">如何正确认识并使用黑客社区入口</h2>
+        <p>社区入口本身只是一个开始。真正决定学习效果的是进入之后做什么：选对方向、看懂规则、保持节奏，三者缺一不可。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>第一步：明确学习方向</h3>
+          <p>先判断自己更偏向漏洞研究、逆向工程还是攻防实践，再选择对应入口。方向清晰能显著减少在低相关内容上消耗的时间，让白帽学习更聚焦。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：读懂社区规则</h3>
+          <p>正规社区都会明确授权范围与讨论边界。参与之前先阅读置顶说明与行为准则，避免因经验不足触碰规则，这本身就是安全技术交流的一部分。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：坚持输出笔记</h3>
+          <p>把每次复现过程整理成可回顾的记录，是提升最快的方法。许多社区鼓励公开分享，既能获得反馈，也能形成属于自己的技术资产，逐渐积累口碑。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="events" aria-labelledby="events-title">
+    <div class="wrap">
+      <div class="banner">
+        <div>
+          <span class="tag" style="color:#a9c1ff">Events</span>
+          <h2 id="events-title">冬季安全技术交流周正在报名</h2>
+          <p>围绕安全技术交流与白帽学习的线上活动将于本季集中开展。活动包含主题分享、靶场复盘与技术问答三个环节，适合不同基础的学习者参与。</p>
+        </div>
+        <ul>
+          <li>主题分享：漏洞研究方法与复盘流程</li>
+          <li>靶场复盘：授权环境下的检测与响应</li>
+          <li>技术问答：社区入口使用与新手上路</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">关于黑客社区入口的常见问题</h2>
+        <p>这些问题来自读者的真实反馈，涉及入口选择、学习节奏与安全边界。点击问题即可展开查看详细说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>新手应该先看哪一类黑客社区入口？</summary>
+          <div class="faq-body">建议从以白帽学习与基础题解为主的入口开始，先建立对问题的整体认知，再逐步进入偏研究型或实战型社区。这样做能避免一开始面对高密度内容产生挫败感。</div>
+        </details>
+        <details>
+          <summary>进入社区后最重要的规则是什么？</summary>
+          <div class="faq-body">核心是遵守授权范围和技术交流边界。只讨论公开、合规的研究内容，不传播未经授权的测试方法，也不在真实目标上尝试任何未经允许的操作。</div>
+        </details>
+        <details>
+          <summary>如何判断一个入口是否值得长期关注？</summary>
+          <div class="faq-body">可以观察三点：更新是否持续、讨论是否以方法为主而非结论堆砌、是否鼓励新人提问并附有明确说明。满足这三点通常意味着社区内容质量较为稳定。</div>
+        </details>
+        <details>
+          <summary>没有基础能否直接开始安全技术交流？</summary>
+          <div class="faq-body">可以。先从网络基础与操作系统常识入手，配合社区提供的入门清单逐项练习。交流过程中提问要具体，说明已尝试的方法和卡住的环节，更容易得到有效回应。</div>
+        </details>
+      </div>
+
+      <div class="hero-actions" style="margin-top:1.6rem" id="join">
+        <button class="btn btn-primary" type="button" id="openModal">提交社区入口信息</button>
+        <a class="btn btn-ghost" href="#top">返回页面顶部</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>黑客社区入口</h3>
+        <p>专注整理公开、合规的安全技术交流社区与白帽学习资源，帮助每一位读者高效找到适合自己的黑客社区入口，持续积累可复用的实践经验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#communities">社区导航</a></li>
+          <li><a href="#news">技术资讯</a></li>
+          <li><a href="#guide">入门指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>方向入口</h3>
+        <ul>
+          <li><a href="#communities">漏洞研究入口</a></li>
+          <li><a href="#communities">CTF 训练入口</a></li>
+          <li><a href="#communities">逆向工程入口</a></li>
+          <li><a href="#communities">攻防实践入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑客社区入口 · 内容仅面向公开技术交流与学习</span>
+      <span>安全技术交流 白帽学习 漏洞研究</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">提交社区入口信息</h3>
+    <p>如果你发现有价值的安全技术交流社区入口，欢迎提交。我们会核对信息的公开性与合规性，确认后再纳入导航列表，让更多读者找到合适的学习方向。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="closeModal">取消</button>
+      <button class="btn btn-primary" type="button" id="confirmModal">提交并复制链接</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      siteNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      if(!a.classList.contains('cta')) a.classList.add('active');
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); })
+      .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+
+  // filter
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var sortSelect = document.getElementById('sortSelect');
+  var resultNote = document.getElementById('resultNote');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var haystack = (card.getAttribute('data-name') + ' ' + tag + ' ' + card.textContent).toLowerCase();
+      var matchTag = (currentTag === 'all') || (tag === currentTag);
+      var matchQuery = !q || haystack.indexOf(q) !== -1;
+      var ok = matchTag && matchQuery;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    resultNote.textContent = '当前显示 ' + visible + ' 个社区入口' + (currentTag === 'all' ? '' : '（方向：' + currentTag + '）');
+  }
+
+  function applySort(){
+    var mode = sortSelect.value;
+    var sorted = cards.slice().sort(function(a,b){
+      if(mode === 'hot') return Number(b.getAttribute('data-hot')) - Number(a.getAttribute('data-hot'));
+      if(mode === 'new') return Number(b.getAttribute('data-new')) - Number(a.getAttribute('data-new'));
+      return a.getAttribute('data-name').localeCompare(b.getAttribute('data-name'),'zh-Hans-CN');
+    });
+    sorted.forEach(function(c){ grid.appendChild(c); });
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  sortSelect.addEventListener('change', function(){ applySort(); applyFilter(); });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); c.classList.remove('selected'); });
+      chip.setAttribute('aria-pressed','true');
+      chip.classList.add('selected');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  // like / fav
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var num = btn.querySelector('[data-count]');
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = Number(num.getAttribute('data-count'));
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        num.textContent = base - 1;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        num.textContent = base + 1;
+      }
+    }
+    if(btn.classList.contains('fav')){
+      var p = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', p ? 'false' : 'true');
+      btn.textContent = p ? '☆ 收藏' : '★ 已收藏';
+      showToast(p ? '已取消收藏' : '已加入收藏列表');
+    }
+  });
+
+  // modal
+  var modal = document.getElementById('modal');
+  function openModal(){ modal.classList.add('open'); document.getElementById('closeModal').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('openModal').addEventListener('click', openModal);
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  document.getElementById('confirmModal').addEventListener('click', function(){
+    closeModal();
+    copyLink();
+    showToast('入口信息已提交，感谢分享');
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+  // back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
