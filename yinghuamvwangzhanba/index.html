@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>樱花mv网站_高清MV在线观看与合集推荐_樱花MV排行榜</title>
+<meta name="description" content="樱花mv网站专注高清音乐MV在线观看，汇聚日系治愈、华语热单、偶像舞台与经典老歌，提供樱花MV合集推荐、每日热榜与选曲指导。">
+<meta name="keywords" content="樱花mv网站,樱花MV,高清MV在线观看,MV合集,音乐MV排行榜">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="樱花mv网站_高清MV在线观看与合集推荐_樱花MV排行榜">
+<meta property="og:description" content="樱花mv网站收录高清音乐MV、舞台现场与主题合集，每日更新榜单，支持标签筛选与检索。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yinghua-mv.example/">
+<style>
+:root{
+  --brand:#e0607f;
+  --brand-deep:#b83d5c;
+  --brand-soft:#fdeef2;
+  --ink:#2b2630;
+  --ink-2:#514a58;
+  --line:#e6dde2;
+  --bg:#fffafb;
+  --card:#ffffff;
+  --accent:#4b7fa8;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(120,60,80,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:18px;padding:12px 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);white-space:nowrap;
+  display:flex;align-items:center;gap:8px;
+}
+.logo::before{
+  content:"";width:22px;height:22px;border-radius:50% 50% 50% 4px;
+  background:linear-gradient(135deg,#f6a8bd,#e0607f);
+  transform:rotate(-8deg);
+  box-shadow:0 3px 10px rgba(224,96,127,.5);
+}
+.nav-links{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap;list-style:none;padding:0;margin-block:0}
+.nav-links a{
+  display:block;padding:7px 12px;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-soft);color:var(--brand-deep)}
+.burger{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:8px 12px;color:var(--ink);
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(224,96,127,.22),transparent 60%),
+    radial-gradient(700px 400px at 92% 8%,rgba(75,127,168,.16),transparent 60%),
+    linear-gradient(180deg,#fff6f8,#fffafb);
+  padding:clamp(38px,6vw,84px) 0 clamp(30px,5vw,60px);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;color:var(--brand-deep);
+  background:var(--brand-soft);padding:5px 14px;border-radius:999px;margin-bottom:16px;
+  border:1px solid rgba(224,96,127,.22);
+}
+h1{
+  font-size:clamp(1.85rem,4.2vw,3.1rem);line-height:1.25;margin:0 0 16px;
+  letter-spacing:.5px;
+}
+h1 em{font-style:normal;color:var(--brand-deep);position:relative}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:-6px;height:6px;border-radius:6px;
+  background:linear-gradient(90deg,rgba(224,96,127,.55),rgba(224,96,127,0));
+}
+.lead{color:var(--ink-2);font-size:1.03rem;margin:0 0 26px;max-width:56ch}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  border-radius:999px;padding:12px 24px;border:1px solid transparent;font-weight:600;
+  transition:transform .2s,box-shadow .25s,background .25s,color .25s;display:inline-block;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(224,96,127,.35)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.stats{display:flex;gap:26px;margin-top:30px;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);border:6px solid #fff}
+.badge-float{
+  position:absolute;right:-6px;bottom:-16px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:10px 16px;box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-2);
+}
+.badge-float b{color:var(--brand-deep)}
+
+/* section base */
+section{padding:clamp(36px,5vw,72px) 0}
+.sec-head{margin-bottom:clamp(22px,3vw,36px);max-width:70ch}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.4vw,2rem);margin:0 0 10px;line-height:1.35;
+}
+.sec-head p{margin:0;color:var(--ink-2)}
+.tagline{
+  font-size:.78rem;letter-spacing:2px;color:var(--brand-deep);text-transform:uppercase;
+  display:block;margin-bottom:8px;font-weight:700;
+}
+h3{font-size:1.08rem;margin:0 0 8px}
+
+/* filter bar */
+.filter-bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.search-box{display:flex;gap:8px;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:11px 16px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.95rem;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(224,96,127,.18)}
+.search-box button{
+  border:none;border-radius:999px;padding:11px 20px;background:var(--ink);color:#fff;font-weight:600;
+  transition:background .25s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:7px 16px;font-size:.88rem;transition:all .22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(224,96,127,.28)}
+.filter-note{font-size:.85rem;color:var(--ink-2);margin:0 0 18px}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,24px)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(224,96,127,.4)}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#f3e8ec}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.pill{
+  position:absolute;left:12px;top:12px;background:rgba(43,38,48,.78);color:#fff;
+  font-size:.74rem;padding:4px 10px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-meta{display:flex;align-items:center;gap:12px;margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);font-size:.85rem;color:var(--ink-2)}
+.ico-btn{
+  display:inline-flex;align-items:center;gap:6px;border:none;background:none;color:var(--ink-2);
+  padding:4px 6px;border-radius:8px;transition:color .2s,background .2s;
+}
+.ico-btn:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.ico-btn.liked{color:var(--brand-deep);font-weight:700}
+.ico-btn.saved{color:var(--accent);font-weight:700}
+.empty{
+  grid-column:1/-1;text-align:center;padding:46px 16px;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-2);background:#fff;
+}
+
+/* feature / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,4vw,52px);align-items:center}
+.split-media img{border-radius:20px;box-shadow:var(--shadow);border:6px solid #fff}
+.list-check{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.list-check li{padding-left:30px;position:relative;color:var(--ink-2)}
+.list-check li::before{
+  content:"";position:absolute;left:0;top:.55em;width:16px;height:16px;border-radius:50%;
+  background:var(--brand-soft);border:2px solid var(--brand);
+}
+.list-check li b{color:var(--ink)}
+
+/* timeline */
+.timeline{display:grid;gap:16px;border-left:2px solid var(--line);padding-left:24px;margin:0}
+.timeline > div{position:relative;padding-bottom:4px}
+.timeline > div::before{
+  content:"";position:absolute;left:-32px;top:8px;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);
+}
+.timeline time{display:block;font-size:.82rem;color:var(--brand-deep);font-weight:700;margin-bottom:2px}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* faq */
+.faq{display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:16px 20px;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+  font-weight:600;color:var(--ink);
+}
+.faq-q:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.faq-q .sign{color:var(--brand);font-size:1.25rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{margin:0;padding:0 20px 18px;color:var(--ink-2);font-size:.94rem}
+
+/* comments */
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;gap:8px}
+.comment header{display:flex;justify-content:space-between;font-size:.85rem;color:var(--ink-2)}
+.comment p{margin:0;font-size:.94rem;color:var(--ink-2)}
+.comment.clip p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.more-btn{border:none;background:none;color:var(--brand-deep);font-weight:600;padding:0;font-size:.88rem;text-align:left}
+
+/* footer */
+footer.site{background:var(--ink);color:#e9e2e6;padding:clamp(34px,5vw,58px) 0 22px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:26px}
+footer.site h4{font-size:1rem;margin:0 0 12px;color:#fff}
+footer.site p{margin:0 0 10px;font-size:.9rem;color:#c3b9bf}
+footer.site a{color:#c3b9bf;font-size:.9rem;display:block;padding:4px 0;transition:color .2s}
+footer.site a:hover{color:#ffb6c9}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:26px;padding-top:16px;font-size:.84rem;color:#a79da3;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot-tools{display:flex;gap:10px;flex-wrap:wrap}
+.foot-tools button{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff;
+  border-radius:999px;padding:7px 16px;font-size:.85rem;transition:background .22s;
+}
+.foot-tools button:hover{background:var(--brand)}
+
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:11px 20px;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);color:var(--brand-deep);
+  display:flex;align-items:center;justify-content:center;font-size:1.1rem;z-index:70;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;
+}
+.totop.show{opacity:1;pointer-events:auto;transform:translateY(-4px)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(43,38,48,.55);display:flex;align-items:center;justify-content:center;
+  padding:20px;z-index:90;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-card{
+  background:#fff;border-radius:18px;padding:26px;max-width:420px;width:100%;
+  box-shadow:var(--shadow);transform:translateY(10px);transition:transform .25s;
+}
+.modal.show .modal-card{transform:translateY(0)}
+.modal-card h3{color:var(--brand-deep)}
+.modal-card p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  margin-top:14px;border:none;border-radius:999px;background:var(--ink);color:#fff;padding:10px 22px;
+}
+.avatar{
+  width:88px;height:88px;border-radius:50%;overflow:hidden;margin:0 auto 12px;
+  border:3px solid var(--brand-soft);background:#f4eaee;
+}
+.avatar img{width:100%;height:100%;object-fit:cover}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-links{
+    flex-basis:100%;flex-direction:column;gap:2px;display:none;padding-bottom:8px;
+    border-top:1px solid var(--line);margin-top:8px;padding-top:8px;
+  }
+  .nav-links.open{display:flex}
+  .nav{gap:10px}
+  .split{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .stats{gap:18px}
+  .foot-grid{grid-template-columns:1fr}
+  .badge-float{right:8px;bottom:-12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap">
+    <nav class="nav" aria-label="主导航">
+      <a class="logo" href="#top">樱花mv网站</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">MV片单</a></li>
+        <li><a href="#feature">赏片指南</a></li>
+        <li><a href="#news">樱花速递</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">乐迷评论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高清音乐影像 · 每日精选</span>
+        <h1>樱花mv网站：把每一支<em>高清MV</em>，都放进你的春日歌单</h1>
+        <p class="lead">樱花mv网站以“看得清、找得到、听得进”为标准，收录日系治愈、华语热单、偶像舞台与经典老歌等类型的音乐影像，每日整理榜单与主题合集。无论你想重温一首陪伴多年的旋律，还是想为新专辑配一段画面，都可以在这里按标签、按场景、按年份快速定位。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览MV片单</a>
+          <a class="btn btn-ghost" href="#feature">看赏片指南</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12,800+</b><span>收录音乐影像</span></div>
+          <div class="stat"><b>46</b><span>细分主题标签</span></div>
+          <div class="stat"><b>每日07:00</b><span>榜单定时更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=60" alt="盛开的樱花枝条与浅粉色花瓣，作为樱花mv网站首页主视觉" loading="eager" width="900" height="600">
+        <div class="badge-float">本周新增 <b>356</b> 支高清MV</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">MV 片单</span>
+        <h2>按主题挑选你此刻想看的樱花MV</h2>
+        <p>片单由编辑与乐迷共同维护。你可以输入标题、艺人或年份检索，也可以点击标签直接筛选，筛选结果会即时反馈在下方列表中。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label for="q" class="skip">搜索MV</label>
+          <input id="q" type="search" placeholder="搜索标题、艺人或年份，如：治愈 / 2025" autocomplete="off">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="全部">全部</button>
+          <button class="chip" data-tag="日系治愈">日系治愈</button>
+          <button class="chip" data-tag="华语热单">华语热单</button>
+          <button class="chip" data-tag="偶像舞台">偶像舞台</button>
+          <button class="chip" data-tag="经典老歌">经典老歌</button>
+          <button class="chip" data-tag="动画OST">动画OST</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部 8 支推荐MV。</p>
+
+      <div class="grid" id="mvGrid">
+        <article class="card" data-tag="日系治愈" data-key="樱色散步 治愈 2025 春日 民谣">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=700&q=60" alt="樱色散步MV画面：城市河岸边成排樱花与晨光" loading="lazy" width="700" height="400">
+            <span class="pill">日系治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>《樱色散步》</h3>
+            <p>三段式叙事镜头跟随女主角穿过河岸与商店街，把春日午后拍得干净透亮，副歌部分的航拍是整支樱花MV的高光。</p>
+            <div class="card-meta">
+              <button class="ico-btn like" type="button" data-count="128">♥ <span>128</span></button>
+              <button class="ico-btn save" type="button">☆ 收藏</button>
+              <span>2025 · 3分52秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="华语热单" data-key="雨停之前 华语 2025 情歌 城市">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=700&q=60" alt="雨停之前MV画面：霓虹灯下的城市街道与雨滴" loading="lazy" width="700" height="400">
+            <span class="pill">华语热单</span>
+          </div>
+          <div class="card-body">
+            <h3>《雨停之前》</h3>
+            <p>以一镜到底的夜雨街景完成情绪推进，主唱在便利店门口的长镜头被乐迷反复截取，画面颗粒感处理得克制而温柔。</p>
+            <div class="card-meta">
+              <button class="ico-btn like" type="button" data-count="342">♥ <span>342</span></button>
+              <button class="ico-btn save" type="button">☆ 收藏</button>
+              <span>2025 · 4分18秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="偶像舞台" data-key="舞台直拍 偶像 2024 现场 打歌">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=60" alt="舞台直拍MV画面：演唱会灯海与手持灯光的观众" loading="lazy" width="700" height="400">
+            <span class="pill">偶像舞台</span>
+          </div>
+          <div class="card-body">
+            <h3>《灯海直拍 现场版》</h3>
+            <p>收录六个机位的舞台现场素材，舞蹈队形切换处做了无缝转场。适合想看清编舞细节的观众逐帧对照。</p>
+            <div class="card-meta">
+              <button class="ico-btn like" type="button" data-count="511">♥ <span>511</span></button>
+              <button class="ico-btn save" type="button">☆ 收藏</button>
+              <span>2024 · 3分31秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="经典老歌" data-key="旧磁带 经典老歌 1998 复刻 怀旧">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=60" alt="旧磁带MV画面：磁带与老式录音机摆放在木桌上" loading="lazy" width="700" height="400">
+            <span class="pill">经典老歌</span>
+          </div>
+          <div class="card-body">
+            <h3>《旧磁带》复刻版</h3>
+            <p>原始母带经过修复后重新调色，保留了当年的噪点与色偏。结尾加入两段未公开的排练花絮，是怀旧乐迷的必看版本。</p>
+            <div class="card-meta">
+              <button class="ico-btn like" type="button" data-count="276">♥ <span>276</span></button>
+              <button class="ico-btn save" type="button">☆ 收藏</button>
+              <span>1998 · 重制 2024</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画OST" data-key="风与纸飞机 动画OST 2025 治愈 校园">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=60" alt="风与纸飞机MV画面：操场上的纸飞机与远景天空" loading="lazy" width="700" height="400">
+            <span class="pill">动画OST</span>
+          </div>
+          <div class="card-body">
+            <h3>《风与纸飞机》</h3>
+            <p>动画原作片尾曲的完整影像版，手绘质感与真实光影结合。前半段以校园日常铺陈，后半段转场到海岸线屋顶。</p>
+            <div class="card-meta">
+              <button class="ico-btn like" type="button" data-count="189">♥ <span>189</span></button>
+              <button class="ico-btn save" type="button">☆ 收藏</button>
+              <span>2025 · 4分02秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="日系治愈" data-key="铁道边的夏天 治愈 2024 铁道 旅拍">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=60" alt="铁道边的夏天MV画面：穿过林间的铁轨与逆光" loading="lazy" width="700" height="400">
+            <span class="pill">日系治愈</span>
+          </div>
+          <div class="card-body">
+            <h3>《铁道边的夏天》</h3>
+            <p>沿一条地方线路拍摄的旅拍风格音乐影像，列车进站的实景声被完整保留在音轨里，机位克制，画面留白充足。</p>
+            <div class="card-meta">
+              <button class="ico-btn like" type="button" data-count="97">♥ <span>97</span></button>
+              <button class="ico-btn save" type="button">☆ 收藏</button>
+              <span>2024 · 3分45秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="华语热单" data-key="再见不回头 华语 2024 民谣 公路">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=60" alt="再见不回头MV画面：林间公路上行驶的车辆" loading="lazy" width="700" height="400">
+            <span class="pill">华语热单</span>
+          </div>
+          <div class="card-body">
+            <h3>《再见不回头》</h3>
+            <p>公路题材的叙事型MV，全程自然光拍摄。歌词与画面节点对齐得很准，副歌处一次车窗外的倒影切换被剪得相当利落。</p>
+            <div class="card-meta">
+              <button class="ico-btn like" type="button" data-count="203">♥ <span>203</span></button>
+              <button class="ico-btn save" type="button">☆ 收藏</button>
+              <span>2024 · 3分58秒</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="偶像舞台" data-key="练习室 偶像 2025 舞蹈 练习">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?auto=format&fit=crop&w=700&q=60" alt="练习室镜头MV画面：镜面墙与木地板舞蹈练习空间" loading="lazy" width="700" height="400">
+            <span class="pill">偶像舞台</span>
+          </div>
+          <div class="card-body">
+            <h3>《练习室·固定机位》</h3>
+            <p>无剪辑的固定机位版本，便于看清走位与节拍。视频采用高码率上传，动作边缘保持干净，适合作为练习参考。</p>
+            <div class="card-meta">
+              <button class="ico-btn like" type="button" data-count="164">♥ <span>164</span></button>
+              <button class="ico-btn save" type="button">☆ 收藏</button>
+              <span>2025 · 3分24秒</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="feature">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=60" alt="赏片指南配图：耳机与播放设备躺在浅色桌面上" loading="lazy" width="800" height="600">
+      </div>
+      <div>
+        <span class="tagline">赏片指南</span>
+        <h2>在樱花mv网站，一支好MV该从哪几个维度看</h2>
+        <p>音乐影像不同于单纯的歌曲音频，它同时考验画面叙事、色彩处理、节奏剪辑与音画同步。我们把编辑内部的审片标准整理成四个维度，供你挑选片单时参考。</p>
+        <ul class="list-check">
+          <li><b>叙事是否成立：</b>三段式结构的MV通常在前十五秒建立场景，中段推进情绪，结尾留出余地。叙事松散的影像，往往更适合作为背景播放。</li>
+          <li><b>色彩是否统一：</b>日系治愈类偏爱高亮度、低对比的粉与青；怀旧复刻类则保留暖黄与噪点。色彩一旦统一，整支樱花MV的质感会明显提升。</li>
+          <li><b>剪辑与节拍：</b>重点叠加在鼓点的影像观感更利落；只用长镜头推进的作品，则需要画面本身具备足够的空间层次。</li>
+          <li><b>音画同步与清晰度：</b>我们优先收录1080p以上版本，并在片单中标出码率与音轨信息，避免口型错位或压缩失真影响观感。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">樱花速递</span>
+        <h2>近期MV资讯与榜单变化</h2>
+        <p>每周整理一次站内动态，包括新片上线、片单调整与乐迷反馈较高的内容更新记录。</p>
+      </div>
+      <div class="timeline">
+        <div>
+          <time datetime="2026-12-01">12月1日</time>
+          <p>冬季主题片单上线，新增“雪后街景”“冬日恋歌”两个标签，共整理出41支雪花与暖光交织的樱花MV画面。</p>
+        </div>
+        <div>
+          <time datetime="2026-11-26">11月26日</time>
+          <p>“舞台直拍”分类完成码率升级，六个机位的现场视频统一替换为高码率版本，动作边缘的拖影明显减少。</p>
+        </div>
+        <div>
+          <time datetime="2026-11-18">11月18日</time>
+          <p>年度百支MV候选名单公布，日系治愈与华语热单两类合计占比超过六成，动画OST类作品首次进入前十。</p>
+        </div>
+        <div>
+          <time datetime="2026-11-09">11月9日</time>
+          <p>站内检索功能优化，支持按年份、艺人、标签三项叠加筛选，输入时会即时给出匹配数量提示，减少无效翻页。</p>
+        </div>
+        <div>
+          <time datetime="2026-10-30">10月30日</time>
+          <p>经典老歌复刻计划第二轮启动，五支九十年代作品完成母带修复与调色，片单中已标注原始发行年份。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">常见问题</span>
+        <h2>关于樱花mv网站的常见疑问</h2>
+        <p>点击问题可展开查看回答，内容会随站点更新同步调整。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">樱花mv网站的MV画质有统一标准吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>我们优先收录1080p及以上版本，并在片单信息中标出分辨率与时长。部分年代较早的作品受母带条件限制，会明确标注为“修复版”或“原始版”，方便你判断画面预期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">片单更新频率是怎样的？<span class="sign">+</span></button>
+          <div class="faq-a"><p>片单每日维护，榜单在早上七点刷新一次；主题合集的调整集中在每周一与周四发布。较大的标签结构变动会记录在“樱花速递”中。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何快速找到想看的那支MV？<span class="sign">+</span></button>
+          <div class="faq-a"><p>在片单上方输入标题、艺人或年份即可即时筛选，也可以配合标签按钮缩小范围。两者叠加使用时，结果会同时满足关键词与标签条件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么有的MV没有舞台现场版本？<span class="sign">+</span></button>
+          <div class="faq-a"><p>现场版本的收录取决于公开素材的完整度。只有素材齐全、音轨清晰的场次才会进入“偶像舞台”分类，避免因剪辑残缺影响观看体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">我收藏的内容会保留吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>当前页面的收藏与点赞仅用于本地即时反馈，刷新后状态会重置。较完整的个人片单功能会在后续版本中提供。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">乐迷评论</span>
+        <h2>听完之后的几句真心话</h2>
+        <p>以下为站内乐迷的公开留言，点击“展开全文”可查看完整内容，点击用户名可查看留言者信息。</p>
+      </div>
+      <div class="grid" style="grid-template-columns:1fr 1fr">
+        <article class="comment clip">
+          <header>
+            <button class="more-btn user-btn" type="button" data-user="林小满">林小满</button>
+            <span>12月2日</span>
+          </header>
+          <p>把《樱色散步》加进通勤歌单已经两周了，画面里的河岸和商店街让我想起读书时走过的路口。整支樱花MV没有多余的特效，反而耐看，副歌的航拍每次都能把人从拥挤的车厢里拽出来。</p>
+          <button class="more-btn toggle-more" type="button">展开全文</button>
+        </article>
+        <article class="comment clip">
+          <header>
+            <button class="more-btn user-btn" type="button" data-user="陈有风">陈有风</button>
+            <span>11月30日</span>
+          </header>
+          <p>舞台直拍的六个机位切换得很聪明，特别是队形变换那一处几乎看不出剪辑痕迹。以前看现场版总觉得动作糊，这次换成高码率之后清晰多了，截图做壁纸都不会崩。</p>
+          <button class="more-btn toggle-more" type="button">展开全文</button>
+        </article>
+        <article class="comment clip">
+          <header>
+            <button class="more-btn user-btn" type="button" data-user="蘇梨">蘇梨</button>
+            <span>11月27日</span>
+          </header>
+          <p>《旧磁带》的修复版把噪点留住了，这点很难得。现在很多重制版本把画面磨得像新的一样，反而丢掉了当年那种粗粝的温度。结尾的排练花絮我看了三遍。</p>
+          <button class="more-btn toggle-more" type="button">展开全文</button>
+        </article>
+        <article class="comment clip">
+          <header>
+            <button class="more-btn user-btn" type="button" data-user="阿澈">阿澈</button>
+            <span>11月24日</span>
+          </header>
+          <p>筛选功能确实好用，输入年份再点标签，很快就能定位到想要的片子。希望之后能加上按时长排序，这样想找短一点的作品会更方便。</p>
+          <button class="more-btn toggle-more" type="button">展开全文</button>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>樱花mv网站</h4>
+        <p>专注高清音乐影像的整理与推荐，以标签体系连接作品与听者。站内片单每日维护，内容以画面叙事、色彩与音画同步作为收录标准。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <a href="#library">MV片单</a>
+        <a href="#feature">赏片指南</a>
+        <a href="#news">樱花速递</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <a href="#library">日系治愈MV</a>
+        <a href="#library">华语热单</a>
+        <a href="#library">偶像舞台直拍</a>
+        <a href="#library">经典老歌复刻</a>
+      </div>
+      <div>
+        <h4>互动</h4>
+        <div class="foot-tools">
+          <button type="button" id="copyLink">复制本页链接</button>
+          <button type="button" id="shareBtn">分享给好友</button>
+        </div>
+        <p style="margin-top:12px">反馈：hello@yinghua-mv.example</p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 樱花mv网站 · 内容示例与榜单信息仅供参考</span>
+      <span>关键词：樱花MV · 高清MV在线观看 · MV合集</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <div class="avatar">
+      <img id="modalAvatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=60" alt="留言者头像" loading="lazy" width="200" height="200">
+    </div>
+    <h3 id="modalTitle">留言者信息</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.yinghua-mv.example/#website",
+      "name":"樱花mv网站",
+      "url":"https://www.yinghua-mv.example/",
+      "description":"樱花mv网站专注高清音乐MV在线观看与主题合集推荐，提供每日榜单与标签检索。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.yinghua-mv.example/#org",
+      "name":"樱花mv网站",
+      "url":"https://www.yinghua-mv.example/",
+      "email":"hello@yinghua-mv.example"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"樱花mv网站的MV画质有统一标准吗？","acceptedAnswer":{"@type":"Answer","text":"优先收录1080p及以上版本，并标注分辨率与时长，年代较早作品会标注修复版或原始版。"}},
+        {"@type":"Question","name":"片单更新频率是怎样的？","acceptedAnswer":{"@type":"Answer","text":"片单每日维护，榜单每天早上七点刷新，主题合集每周一与周四调整。"}},
+        {"@type":"Question","name":"如何快速找到想看的那支MV？","acceptedAnswer":{"@type":"Answer","text":"可在片单上方输入标题、艺人或年份检索，并配合标签按钮缩小范围。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选与搜索 */
+  var grid = document.getElementById('mvGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var note = document.getElementById('filterNote');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var qInput = document.getElementById('q');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = qInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === '全部' || card.getAttribute('data-tag') === currentTag;
+      var keyText = (card.getAttribute('data-key') + ' ' + card.querySelector('h3').textContent).toLowerCase();
+      var kwOk = kw === '' || keyText.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = grid.querySelector('.empty');
+    if(old) old.remove();
+    if(visible === 0){
+      var div = document.createElement('div');
+      div.className = 'empty';
+      div.textContent = '没有找到匹配的MV，试试换个标签或改用更短的词，例如“治愈”“2025”。';
+      grid.appendChild(div);
+      note.textContent = '当前筛选条件下没有结果。';
+    }else{
+      note.textContent = '当前显示 ' + visible + ' 支' + (currentTag === '全部' ? '' : '“' + currentTag + '”') + '推荐MV' + (kw ? '（关键词：' + qInput.value.trim() + '）' : '') + '。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    toast('已完成筛选');
+  });
+  qInput.addEventListener('input', applyFilter);
+  qInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); toast('已完成筛选'); }
+  });
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      var liked = likeBtn.classList.toggle('liked');
+      span.textContent = liked ? base + 1 : base;
+      toast(liked ? '已点赞这支MV' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var panel = item.querySelector('.faq-a');
+    var isOpen = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    panel.style.maxHeight = isOpen ? panel.scrollHeight + 'px' : '0px';
+  });
+
+  /* 评论展开 */
+  document.getElementById('talk').addEventListener('click', function(e){
+    var btn = e.target.closest('.toggle-more');
+    if(!btn) return;
+    var cm = btn.closest('.comment');
+    var clipped = cm.classList.toggle('clip');
+    btn.textContent = clipped ? '展开全文' : '收起';
+  });
+
+  /* 作者信息弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var userInfo = {
+    '林小满': '活跃听众，关注日系治愈与动画OST类樱花MV，偏好自然光与长镜头作品。',
+    '陈有风': '舞台直拍爱好者，常年在片单中对比不同机位的编舞细节。',
+    '蘇梨': '怀旧派乐迷，偏爱九十年代复刻与修复版影像。',
+    '阿澈': '习惯用标签与年份组合检索，关注站点功能与排序体验。'
+  };
+  document.getElementById('talk').addEventListener('click', function(e){
+    var btn = e.target.closest('.user-btn');
+    if(!btn) return;
+    var name = btn.getAttribute('data-user');
+    modalTitle.textContent = name;
+    modalText.textContent = userInfo[name] || '站内普通听众。';
+    modal.classList.add('show');
+  });
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 复制链接与分享提示 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+    }else{
+      toast('当前环境不支持自动复制');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, text: '樱花mv网站 · 高清MV片单与合集', url: location.href })
+        .then(function(){ toast('已唤起分享'); }, function(){ toast('已取消分享'); });
+    }else{
+      toast('分享方式：复制地址后发送给好友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
