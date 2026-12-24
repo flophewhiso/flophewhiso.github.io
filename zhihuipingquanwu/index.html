@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>智慧屏全屋智能入口_家庭中控终端_影音娱乐｜禾境智屏</title>
+<meta name="description" content="禾境智屏是面向全屋场景的智慧屏全屋智能入口，集家庭中控、语音交互、影音娱乐与能耗可视于一体，让家居设备一屏联动。">
+<meta name="keywords" content="智慧屏全屋智能入口,家庭中控终端,智慧屏,全屋智能">
+<meta name="theme-color" content="#0f2a3f">
+<link rel="canonical" href="https://www.hejing-screen.cn/">
+<meta property="og:title" content="禾境智屏｜智慧屏全屋智能入口">
+<meta property="og:description" content="一屏掌控全屋设备，语音、触控与多端联动让智慧屏成为家庭中控终端。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Brand","name":"禾境智屏","url":"https://www.hejing-screen.cn/","description":"智慧屏全屋智能入口品牌，提供家庭中控终端、影音娱乐与能耗可视方案。","logo":"https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=200&q=70","slogan":"一屏联动全屋","sameAs":["https://www.hejing-screen.cn/"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"禾境智屏","url":"https://www.hejing-screen.cn/","potentialAction":{"@type":"SearchAction","target":"https://www.hejing-screen.cn/?q={search_term_string}","query-input":"required name=search_term_string"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"智慧屏作为全屋智能入口需要预留网线吗？","acceptedAnswer":{"@type":"Answer","text":"建议在中控位预留一条千兆网线与一路 86 底盒电源，有线回程更稳定，无线也可通过 5GHz 信道使用。"}},{"@type":"Question","name":"不同品牌的设备能否接入同一块智慧屏？","acceptedAnswer":{"@type":"Answer","text":"禾境智屏支持多种主流协议与云端对接，常见灯具、窗帘、空调、门锁与传感器均可实现同一入口控制。"}},{"@type":"Question","name":"屏幕长时间待机会影响寿命吗？","acceptedAnswer":{"@type":"Answer","text":"设备具备环境光感应与息屏策略，夜间自动降低亮度，待机功耗低于 8W，长期运行更省电。"}}]}
+</script>
+<style>
+:root{
+  --ink:#0f2a3f;
+  --ink-2:#163d57;
+  --brand:#1f7a72;
+  --brand-2:#2fa39a;
+  --accent:#e2a44b;
+  --bg:#f4f7f8;
+  --card:#ffffff;
+  --muted:#5c6f7c;
+  --line:#d8e2e6;
+  --shadow:0 10px 30px rgba(15,42,63,.10);
+  --radius:16px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--max);margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--ink);display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo-标记{
+  width:2rem;height:2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--ink-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--ink);color:#fff;
+  border:0;padding:.55rem .9rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav{margin-left:auto;display:flex;gap:.3rem;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;font-weight:600;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(31,122,114,.12);color:var(--brand)}
+.nav a.active{background:var(--ink);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 600px at 15% -10%,rgba(47,163,154,.35),transparent 60%),
+             linear-gradient(160deg,#0f2a3f 0%,#173f5a 55%,#1f5f6a 100%);
+  color:#fff;
+}
+.hero-inner{
+  max-width:var(--max);margin:0 auto;padding:4.2rem 1.2rem 4.6rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;
+}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+  color:#bfe6e1;border:1px solid rgba(191,230,225,.4);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.25;margin:0 0 1rem;font-weight:800;
+}
+.hero h1 span{color:#8fe0d4}
+.hero p.lead{font-size:1.05rem;color:#d7e7ee;margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;
+  padding:.75rem 1.4rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand-2);color:#04211f}
+.btn-primary:hover{background:#5fd6c8;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.6rem;color:#8fe0d4;line-height:1.2}
+.hero-stats div span{font-size:.86rem;color:#b9d2dc}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.4);
+  border:1px solid rgba(255,255,255,.18);
+}
+.floating-card{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;color:var(--ink);
+  border-radius:14px;padding:.8rem 1rem;box-shadow:var(--shadow);font-size:.85rem;
+  display:flex;align-items:center;gap:.6rem;max-width:76%;
+}
+.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 4px rgba(47,163,154,.2)}
+
+/* sections */
+section{scroll-margin-top:80px}
+.wrap{max-width:var(--max);margin:0 auto;padding:3.4rem 1.2rem}
+.sec-head{max-width:52em;margin-bottom:2rem}
+.sec-head .eyebrow{
+  color:var(--brand);font-weight:800;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.15rem);margin:.35rem 0 .6rem;line-height:1.3}
+.sec-head p{color:var(--muted);margin:0}
+
+/* feature grid */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border-radius:var(--radius);padding:1.5rem;
+  border:1px solid var(--line);box-shadow:0 2px 8px rgba(15,42,63,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(47,163,154,.45)}
+.card .ico{
+  width:2.9rem;height:2.9rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(31,122,114,.14),rgba(226,164,75,.2));
+  font-size:1.35rem;margin-bottom:.9rem;
+}
+.card h3{font-size:1.1rem;margin:0 0 .5rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+
+/* scene / filter */
+.scene-area{background:linear-gradient(180deg,#ffffff 0%,#eef4f5 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;align-items:center}
+.filter-bar .label{font-size:.9rem;color:var(--muted);font-weight:700}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;font-weight:700;cursor:pointer;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.search-box{
+  margin-left:auto;display:flex;gap:.5rem;align-items:center;
+}
+.search-box input{
+  padding:.5rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.92rem;min-width:11rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,163,154,.18)}
+.scene-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.scene-card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.scene-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.scene-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.scene-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.scene-body h3{margin:0;font-size:1.05rem}
+.scene-body p{margin:0;color:var(--muted);font-size:.92rem}
+.scene-meta{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.6rem}
+.chip{
+  font-size:.75rem;font-weight:800;color:var(--brand);background:rgba(31,122,114,.1);
+  padding:.2rem .6rem;border-radius:999px;
+}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .7rem;font-size:.85rem;cursor:pointer;color:var(--muted);font-weight:700;
+  transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.liked{background:rgba(226,164,75,.18);border-color:var(--accent);color:#8a5d13}
+.empty-tip{display:none;padding:1.5rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center}
+
+/* spec / timeline */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{position:relative;padding:0 0 1.5rem 2rem;border-left:2px solid var(--line)}
+.timeline li:last-child{border-left-color:transparent;padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.35rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 4px rgba(47,163,154,.18);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* numbers band */
+.band{background:var(--ink);color:#fff}
+.band .wrap{padding:3rem 1.2rem}
+.band-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;text-align:center}
+.band-grid strong{display:block;font-size:clamp(1.6rem,3vw,2.3rem);color:#8fe0d4;line-height:1.2}
+.band-grid span{font-size:.9rem;color:#c4d8e0}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:56em}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:rgba(47,163,154,.5);box-shadow:0 6px 18px rgba(15,42,63,.07)}
+summary{
+  cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:1.2rem;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:.7rem 0 0;color:var(--muted);font-size:.94rem}
+
+/* action bar */
+.action-bar{
+  position:fixed;right:18px;bottom:18px;display:flex;flex-direction:column;gap:.6rem;z-index:60;
+}
+.fab{
+  width:3rem;height:3rem;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);
+  display:grid;place-items:center;cursor:pointer;font-size:1.05rem;font-weight:700;
+  box-shadow:0 6px 18px rgba(15,42,63,.14);transition:transform .18s,background .2s,color .2s;
+}
+.fab:hover{transform:translateY(-3px);background:var(--ink);color:#fff}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:12px;
+  font-size:.92rem;font-weight:700;opacity:0;pointer-events:none;transition:all .25s;z-index:80;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-back{
+  position:fixed;inset:0;background:rgba(9,26,38,.62);display:none;place-items:center;z-index:90;padding:1.2rem;
+}
+.modal-back.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:32rem;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal h3{margin:0 0 .6rem;font-size:1.2rem}
+.modal p{color:var(--muted);font-size:.94rem;margin:0 0 1.1rem}
+.modal .modal-actions{display:flex;gap:.7rem;justify-content:flex-end;flex-wrap:wrap}
+.modal .btn-primary{background:var(--brand);color:#fff}
+.modal .btn-primary:hover{background:var(--brand-2);color:#06211f}
+.modal .btn-ghost{background:#f1f5f6;color:var(--ink);border-color:var(--line)}
+
+/* footer */
+.site-footer{background:#0b2132;color:#c6d7e0;padding:3.2rem 1.2rem 1.6rem}
+.footer-grid{
+  max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;
+}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.92rem;margin:0 0 .6rem;color:#a9c0cc}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{font-size:.92rem;color:#c6d7e0;transition:color .2s}
+.site-footer a:hover{color:#8fe0d4}
+.copyright{
+  max-width:var(--max);margin:2.2rem auto 0;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.85rem;color:#8fa8b6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 1.2rem 3.4rem}
+  .feature-grid,.scene-grid{grid-template-columns:repeat(2,1fr)}
+  .band-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;padding:.8rem 1.2rem 1.1rem;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(15,42,63,.12);gap:.2rem;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem}
+  .feature-grid,.scene-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-stats{gap:1.2rem}
+  .floating-card{position:static;margin-top:1rem;max-width:none}
+  .band-grid{grid-template-columns:1fr 1fr;gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .wrap{padding:2.6rem 1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo"><span class="logo-标记">禾</span>禾境智屏</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">菜单</button>
+    <nav class="nav" id="navMenu" aria-label="主导航">
+      <a href="#entry" class="active">智能入口</a>
+      <a href="#scenes">场景方案</a>
+      <a href="#how">联动原理</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系体验</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="entry">
+    <div class="hero-inner">
+      <div>
+        <span class="kicker">全屋智能 · 一屏中枢</span>
+        <h1>智慧屏全屋智能入口，让家中设备在同一块<span>屏幕</span>上协同</h1>
+        <p class="lead">禾境智屏把中控、语音、影音与能耗可视集成到一台壁挂终端。回家场景、睡眠场景、离家布防，都能在智慧屏全屋智能入口处一键触发，家人不必再在多个 App 之间来回切换。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scenes">查看场景方案</a>
+          <a class="btn btn-ghost" href="#how">了解联动原理</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4.2s</strong><span>场景指令全屋下发</span></div>
+          <div><strong>180+</strong><span>可接入设备品类</span></div>
+          <div><strong>&lt;8W</strong><span>息屏待机功耗</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="客厅墙面安装的智慧屏全屋智能入口，正在显示家庭中控界面" width="900" height="600" loading="eager">
+        <div class="floating-card"><span class="dot"></span><span>客厅灯光 · 窗帘 · 空调已进入回家场景</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Why One Screen</div>
+        <h2>为什么家庭中控终端值得留在墙面</h2>
+        <p>手机适合随身，音箱适合远场，而一块固定位置的智慧屏，承担的是全家共享的决策界面。它同时是信息面板、操作入口与情绪出口，让家庭中控终端真正被每天使用。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⌂</div>
+          <h3>一户一中的统一入口</h3>
+          <p>设备列表、场景按钮与设备状态集中在首屏，老人和来访客人都能看懂。作为智慧屏全屋智能入口，它减少了学习成本，也让家庭成员的操作习惯保持一致。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◉</div>
+          <h3>触控、语音、手势并行</h3>
+          <p>厨房手上有水时用语音，客厅沙发上用触控，靠近屏幕时手势翻页。三种交互互为备份，避免单一方式失效时整个入口不可用。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">▤</div>
+          <h3>能耗可视化，不只看开关</h3>
+          <p>空调、热水器、照明分路计量，按月给出用电曲线与异常提醒。节能建议基于真实数据，而不是泛泛的文案，让家庭中控终端具备长期管理价值。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">▶</div>
+          <h3>影音面板与中控共用一块屏</h3>
+          <p>熄灯后它是一台壁挂影音终端，播放音乐、片单与天气播报；需要控制全屋时，上滑即回到控制面板，形态切换不必更换硬件。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⛨</div>
+          <h3>家庭安全状态常驻显示</h3>
+          <p>门锁、烟雾、水浸与人体感应状态在顶栏常驻。异常发生时屏幕高亮、语音播报并推送手机，智慧屏成为家庭安全的第一现场。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⇄</div>
+          <h3>断网仍可执行本地场景</h3>
+          <p>关键场景写入本地存储，网络中断时照明、窗帘与空调依旧可控。云端负责远程与升级，本地负责即时响应，两者互不替代。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene-area" id="scenes">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Scene Library</div>
+        <h2>按空间挑选你的智慧屏场景</h2>
+        <p>不同户型的动线差异很大。下方场景按空间类型整理，可用标签筛选，也可直接搜索空间或场景名称，快速判断哪一套更适合自己的家。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="场景筛选">
+        <span class="label">筛选</span>
+        <button class="tag-btn" data-tag="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-tag="客厅" aria-pressed="false">客厅</button>
+        <button class="tag-btn" data-tag="卧室" aria-pressed="false">卧室</button>
+        <button class="tag-btn" data-tag="厨房" aria-pressed="false">厨房</button>
+        <button class="tag-btn" data-tag="玄关" aria-pressed="false">玄关</button>
+        <div class="search-box">
+          <label class="skip" for="sceneSearch">搜索场景</label>
+          <input id="sceneSearch" type="search" placeholder="搜索场景或空间…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="scene-grid" id="sceneGrid">
+        <article class="scene-card" data-tag="客厅" data-name="回家场景 客厅 灯光 窗帘 空调">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=70" alt="客厅墙面的智慧屏显示回家场景，灯光与窗帘同步开启" width="700" height="438" loading="lazy">
+          <div class="scene-body">
+            <h3>回家场景</h3>
+            <p>门锁识别后自动亮灯、开窗帘、空调预冷，智慧屏播报当日行程与天气。</p>
+            <div class="scene-meta"><span class="chip">客厅</span><button class="like-btn" data-likes="128">♥ 128</button></div>
+          </div>
+        </article>
+        <article class="scene-card" data-tag="卧室" data-name="睡眠场景 卧室 灯光 助眠 白噪音">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=700&q=70" alt="卧室床头的智慧屏进入睡眠模式，屏幕亮度调低显示助眠界面" width="700" height="438" loading="lazy">
+          <div class="scene-body">
+            <h3>睡眠场景</h3>
+            <p>一键切换暖光、关闭窗帘、启动白噪音，屏幕在设定时间后自动息屏。</p>
+            <div class="scene-meta"><span class="chip">卧室</span><button class="like-btn" data-likes="96">♥ 96</button></div>
+          </div>
+        </article>
+        <article class="scene-card" data-tag="厨房" data-name="厨房场景 语音 计时 影音 食谱">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=70" alt="厨房台面旁的智慧屏显示计时与食谱界面，配合语音操作" width="700" height="438" loading="lazy">
+          <div class="scene-body">
+            <h3>厨房场景</h3>
+            <p>免手操作设置计时，油烟机与照明联动，做饭时还能收听隔空播放的内容。</p>
+            <div class="scene-meta"><span class="chip">厨房</span><button class="like-btn" data-likes="74">♥ 74</button></div>
+          </div>
+        </article>
+        <article class="scene-card" data-tag="玄关" data-name="离家布防 玄关 门锁 传感器 安防">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=700&q=70" alt="玄关处的智慧屏显示离家布防状态与门窗传感器信息" width="700" height="438" loading="lazy">
+          <div class="scene-body">
+            <h3>离家布防</h3>
+            <p>出门前在玄关屏确认全屋设备状态，门锁上膛即进入布防并推送确认信息。</p>
+            <div class="scene-meta"><span class="chip">玄关</span><button class="like-btn" data-likes="112">♥ 112</button></div>
+          </div>
+        </article>
+        <article class="scene-card" data-tag="客厅" data-name="影音模式 客厅 投影 幕布 音响 熄灯">
+          <img src="https://images.unsplash.com/photo-1567696911980-2eed69a46042?auto=format&fit=crop&w=700&q=70" alt="客厅影音模式下智慧屏切换为播控面板，灯光随之调暗" width="700" height="438" loading="lazy">
+          <div class="scene-body">
+            <h3>影音模式</h3>
+            <p>幕布降下、灯光调暗、音响切换为影院模式，智慧屏转为播控面板。</p>
+            <div class="scene-meta"><span class="chip">客厅</span><button class="like-btn" data-likes="83">♥ 83</button></div>
+          </div>
+        </article>
+        <article class="scene-card" data-tag="卧室" data-name="晨起唤醒 卧室 窗帘 音乐 播报">
+          <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=700&q=70" alt="清晨卧室的智慧屏显示天气与日程，窗帘缓缓打开" width="700" height="438" loading="lazy">
+          <div class="scene-body">
+            <h3>晨起唤醒</h3>
+            <p>按作息时间渐亮灯光、拉开窗帘，屏幕给出天气、通勤与家庭提醒。</p>
+            <div class="scene-meta"><span class="chip">卧室</span><button class="like-btn" data-likes="67">♥ 67</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的场景，试着换个关键词，或点击“全部”查看完整列表。</p>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">How It Works</div>
+        <h2>一块屏如何成为全屋智能入口</h2>
+        <p>入口之所以成立，不在于能装多少 App，而在于它处在家庭网络与家庭关系的中心位置。禾境智屏用三步把设备、协议与人的习惯串起来。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=800&q=70" alt="家庭网络中枢与多路设备连接的示意图近景" width="800" height="533" loading="lazy">
+        <ol class="timeline">
+          <li>
+            <h3>01 接入：多协议网关内置</h3>
+            <p>设备端支持主流无线与有线协议，网关内置于屏体，减少额外盒子与电源适配器。老设备可通过红外转发继续使用，不必整体更换。</p>
+          </li>
+          <li>
+            <h3>02 建模：按房间归位设备</h3>
+            <p>安装时按房间与功能归类，客厅、卧室、厨房各自成组。智慧屏首页以空间维度展示状态，减少找不到设备的情况。</p>
+          </li>
+          <li>
+            <h3>03 编排：场景与日常作息绑定</h3>
+            <p>把“回家”“睡眠”“离家”写成条件加动作的组合，可绑定时间、门锁、人体感应或语音指令。场景之间的优先级可调，避免同时触发时互相覆盖。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-label="品牌数据">
+    <div class="wrap">
+      <div class="band-grid">
+        <div><strong>12 年</strong><span>智能家居与显示产品研发积累</span></div>
+        <div><strong>38 城</strong><span>线下体验与上门安装服务网络</span></div>
+        <div><strong>4.8 / 5</strong><span>已安装家庭的满意度回访均值</span></div>
+        <div><strong>24h</strong><span>在线技术支持响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>安装与使用中的常见疑问</h2>
+        <p>下面这些问题来自真实安装回访中最常被提及的部分，涉及布线、兼容性与日常维护，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>安装智慧屏作为全屋智能入口需要提前布线吗？</summary>
+          <p>建议在中控位置预留一条千兆网线与一路 86 底盒电源，有线回程在设备较多时更稳定。若现场条件有限，5GHz 无线频段同样可以正常工作，一般不影响场景响应速度。</p>
+        </details>
+        <details>
+          <summary>家里已有其他品牌的设备，能统一到一块屏上吗？</summary>
+          <p>灯具、窗帘、空调、门锁与常见传感器大多可以通过协议网关或云端账号接入，纳入同一个入口界面。少数私有协议设备需要搭配原厂桥接，安装前会先做兼容清单确认。</p>
+        </details>
+        <details>
+          <summary>屏幕长期常亮会不会影响使用寿命？</summary>
+          <p>系统根据环境光自动调节亮度，夜间会进入低亮待机，息屏待机功耗低于 8W。中控界面采用防烧屏轮播策略，静态图标会周期性微移，降低长期显示固定内容的风险。</p>
+        </details>
+        <details>
+          <summary>断网或路由器重启时，家里的灯光还能控制吗？</summary>
+          <p>照明、窗帘、空调等关键场景保存在本地，断网期间依旧可以在屏上触发与语音控制。远程查看与固件升级需要网络，恢复后会自动同步状态。</p>
+        </details>
+        <details>
+          <summary>老人和孩子使用有门槛吗？</summary>
+          <p>首屏只保留场景按钮与常用设备，字体与图标可按家庭成员偏好放大。语音唤醒词可以自定义，避免与家中其他设备冲突，操作路径控制在两步以内。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Experience</div>
+        <h2>预约到店体验，带上户型图更高效</h2>
+        <p>体验顾问会根据面积、层高与既有装修进度，给出屏体尺寸、安装位置与设备清单建议。已装修完成的家庭同样有免开槽的壁挂与立装方案可选。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">✉</div>
+          <h3>邮件咨询</h3>
+          <p>发送户型与需求至 service@hejing-screen.cn，两个工作日内回复方案与报价区间。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">☎</div>
+          <h3>服务热线</h3>
+          <p>400-800-0624，工作日 9:00 至 20:00 提供选型、兼容性查询与安装预约。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⌖</div>
+          <h3>体验门店</h3>
+          <p>覆盖杭州、苏州、成都、武汉等 38 座城市，可在门店实测语音响应与场景联动。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="action-bar">
+  <button class="fab" id="favBtn" aria-label="收藏本页" title="收藏本页">☆</button>
+  <button class="fab" id="shareBtn" aria-label="复制页面链接" title="复制页面链接">⧉</button>
+  <button class="fab" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-back" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享给家人一起看</h3>
+    <p id="modalText">页面链接已准备好，可以发送给家里负责装修的那一位，一起挑选更适合的智慧屏场景。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">知道了</button>
+      <button class="btn btn-primary" id="modalCopy">复制链接</button>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h4>禾境智屏</h4>
+      <p>以智慧屏全屋智能入口为核心的家庭中控终端品牌，专注显示交互、场景编排与能耗可视，为不同户型提供可落地的全屋智能方案。</p>
+      <p>本页介绍的产品参数与服务范围以实际交付为准。</p>
+    </div>
+    <div>
+      <h4>产品</h4>
+      <ul>
+        <li><a href="#entry">智慧屏全屋智能入口</a></li>
+        <li><a href="#why">家庭中控终端</a></li>
+        <li><a href="#scenes">场景方案库</a></li>
+        <li><a href="#how">联动原理</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>支持</h4>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">安装预约</a></li>
+        <li><a href="#contact">兼容性查询</a></li>
+        <li><a href="#contact">服务热线</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系</h4>
+      <ul>
+        <li>400-800-0624</li>
+        <li>service@hejing-screen.cn</li>
+        <li>工作日 9:00–20:00</li>
+        <li>全国 38 城体验门店</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 禾境智屏 · 智慧屏全屋智能入口</span>
+    <span>让全屋设备在同一块屏上协同</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  navMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(navMenu.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncNav(){
+    var y = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= y) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + (current ? current.id : ''));
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 场景标签筛选 + 搜索 */
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.scene-card'));
+  var searchInput = document.getElementById('sceneSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var matchTag = (currentTag === 'all') || (tag === currentTag);
+      var matchQ = !q || name.indexOf(q) !== -1;
+      var show = matchTag && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      btn.textContent = (liked ? '♥ ' : '♥ ') + (liked ? base + 1 : base);
+      if(liked) showToast('已点赞这个场景');
+    });
+  });
+
+  /* 收藏状态切换 */
+  var favBtn = document.getElementById('favBtn');
+  var saved = false;
+  try { saved = localStorage.getItem('hj_fav') === '1'; } catch(e){ }
+  function renderFav(){
+    favBtn.textContent = saved ? '★' : '☆';
+    favBtn.setAttribute('aria-label', saved ? '已收藏本页' : '收藏本页');
+    favBtn.style.background = saved ? '#e2a44b' : '#fff';
+    favBtn.style.color = saved ? '#3d2a07' : '';
+  }
+  renderFav();
+  favBtn.addEventListener('click', function(){
+    saved = !saved;
+    try { localStorage.setItem('hj_fav', saved ? '1' : '0'); } catch(e){ }
+    renderFav();
+    showToast(saved ? '已收藏到本地' : '已取消收藏');
+  });
+
+  /* 分享 / 复制链接 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  var modalCopy = document.getElementById('modalCopy');
+  var shareBtn = document.getElementById('shareBtn');
+
+  function openModal(){ modal.classList.add('show'); modalCopy.focus(); }
+  function closeModal(){ modal.classList.remove('show'); shareBtn.focus(); }
+
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，去分享吧');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制，去分享吧'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏'); }
+    document.body.removeChild(ta);
+  }
+
+  shareBtn.addEventListener('click', openModal);
+  modalCopy.addEventListener('click', function(){ copyLink(); closeModal(); });
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  function onScroll(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+    syncNav();
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 768 && navMenu.classList.contains('open')){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+  onScroll();
+  applyFilter();
+})();
+</script>
+</body>
+</html>
